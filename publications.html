@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications | Bishal Panthi</title>
+  <meta name="description" content="Publications, preprints and presentations by Bishal Panthi.">
+  <link rel="icon" href="./assets/images/logo.ico">
+
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/main.css">
+  <script src="./assets/js/theme.js" defer></script>
+</head>
+
+<body>
+
+  <nav class="nav">
+    <div class="wrap">
+      <a class="nav-brand" href="./">Bishal Panthi</a>
+      <ul class="nav-links">
+        <li><a href="./">about</a></li>
+        <li><a href="./publications.html" aria-current="page">publications</a></li>
+        <li><a href="./cv.html">cv</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <header class="page-head">
+      <h1>Publications</h1>
+      <p>Papers, preprints and presentations. Click <em>summary</em> for an overview of each.</p>
+    </header>
+
+    <!-- ================= PAPERS ================= -->
+    <section>
+      <h2>Papers</h2>
+
+      <ol class="pubs">
+        <li class="pub">
+          <div class="venue">AAAI-27</div>
+          <div>
+            <p class="pub-title">Judges Should Show Their Work: Proof-Backed Verdicts for the Automated Checkers That Train and Score AI</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span> (sole author)</p>
+            <p class="pub-meta"><em>AAAI-27 Bridge Program</em>, 2027 <span class="status">Accepted</span></p>
+            <div class="pub-links">
+              <details>
+                <summary>summary</summary>
+                <div class="abstract">
+                  <ul>
+                    <li>Audited nine widely used math answer checkers against an exact procedure and found a 27-point accuracy spread (54.3% to 81.1%) on identical model outputs; two of them accept 25–32% of realistic wrong answers.</li>
+                    <li>Built a Lean-based checker that backs every accept and reject with a machine-checked proof. It decides all 4,128 audited answer pairs and rejects all 561 tampered proofs, from a published rulebook of about 100 lines.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="venue alt">Neurocomputing</div>
+          <div>
+            <p class="pub-title">A Deterministic Least Fixed-Point Certificate for Spike Preservation in Trained Spiking Neural Networks under Reset-by-Subtraction Dynamics</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span>, B. Wooding, T. T. Johnson</p>
+            <p class="pub-meta"><em>Neurocomputing</em>, 2026 <span class="status">Under review</span></p>
+            <div class="pub-links">
+              <details>
+                <summary>summary</summary>
+                <div class="abstract">
+                  <ul>
+                    <li>A deterministic, solver-free certificate proving that a trained spiking network keeps firing the same spikes under small input changes, obtained by resolving the reset cascade as a least fixed point.</li>
+                    <li>Certifies 85–93% of hidden-layer spiking activity at perturbation size 0.1 across MNIST, Fashion-MNIST and CIFAR-10, with no violations in 27 settings, and carries the guarantee layer by layer through a convolutional network.</li>
+                    <li>Extends SNNV, the lab's spiking star-set verifier, from fully connected to convolutional architectures.</li>
+                  </ul>
+                </div>
+              </details>
+              <a class="btn" href="https://github.com/bishalpanthi321/SNNProject" target="_blank" rel="noopener">code</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= POSTERS ================= -->
+    <section>
+      <h2>Posters and presentations</h2>
+
+      <ol class="pubs">
+        <li class="pub">
+          <div class="venue muted">VUSE 2026</div>
+          <div>
+            <p class="pub-title">Certifying Internal Noise in Neuromorphic Chips</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span>, B. Wooding, H. Zhang, T. T. Johnson</p>
+            <p class="pub-meta"><em>VUSE Summer Research Symposium</em>, Vanderbilt University, 2026 · Poster</p>
+            <div class="pub-links">
+              <details>
+                <summary>summary</summary>
+                <div class="abstract">
+                  <ul>
+                    <li>Proves which spikes are immune to bounded on-chip hardware noise (membrane noise, threshold mismatch, weight drift) without assuming a noise distribution, by comparing each neuron's margin to its worst-case noise push.</li>
+                    <li>Guarantees the final prediction for 83–92% of inputs under membrane noise and 83–91% under threshold mismatch on a single-layer MNIST network, with no violations in 23,100 simulated noise draws; weight drift was the limiting source.</li>
+                    <li>Measures the price of proof: 7–16% of spikes flagged at risk against 0.9–1.5% that actually flip in simulation.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="venue muted">UGRIP 2026</div>
+          <div>
+            <p class="pub-title">Adversarial Robustness of Deep Spiking Neural Networks</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span>, L. Rumiantseva, V. Bojković, H. AlQuabeh</p>
+            <p class="pub-meta"><em>UGRIP Research Symposium</em>, MBZUAI, 2026 · Presentation</p>
+            <div class="pub-links">
+              <details>
+                <summary>summary</summary>
+                <div class="abstract">
+                  <ul>
+                    <li>Studies how robust deep spiking networks are to FGSM, PGD and Gaussian-noise attacks using SEW-ResNet-18 on CIFAR-10, varying the neuron leak rate and the number of time steps.</li>
+                    <li>A moderate leak rate (about 0.5 to 0.8) gives the most robust networks across time-step settings, and leak and time steps do not simply trade off against each other.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="venue muted">AI4X 2026</div>
+          <div>
+            <p class="pub-title">Modeling the Impact of Explainability on Memory Retention: A Comparative Study of ACT-R and LSTM for Decision Trees and Logistic Regression</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span>, L. B. Rawshan, Z. Wang, B. Y. Lim</p>
+            <p class="pub-meta"><em>AI4X-AC</em>, Singapore, 2026 · Poster</p>
+            <div class="pub-links">
+              <details>
+                <summary>summary</summary>
+                <div class="abstract">
+                  <ul>
+                    <li>Part of CoXAM, a cognitive model that predicts how people understand AI explanations shown as rules (decision trees) or weights (linear models).</li>
+                    <li>A user study of how people predict a model's output and decide what to change to get a different one revealed seven distinct reasoning strategies; the model predicted human answers better than standard ML baselines (Rawshan, Wang and Lim, ACM IUI 2026).</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= EARLIER WORK ================= -->
+    <section>
+      <h2>Earlier work in mathematics</h2>
+
+      <ol class="pubs">
+        <li class="pub">
+          <div class="venue muted">IJRASET</div>
+          <div>
+            <p class="pub-title">Conditions for Inscribed Triangle to Be Similar to Given Triangle</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span> (sole author)</p>
+            <p class="pub-meta"><em>International Journal for Research in Applied Science &amp; Engineering Technology</em>, 10(VII):308–313, 2022</p>
+            <div class="pub-links">
+              <a class="btn" href="https://doi.org/10.22214/ijraset.2022.44310" target="_blank" rel="noopener">paper</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="venue muted">IJSRED</div>
+          <div>
+            <p class="pub-title">Probability Inequality Relation between the Area of a Given Triangle and That of Its Inscribed Triangle</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span>, A. Shah</p>
+            <p class="pub-meta"><em>International Journal of Scientific Research and Engineering Development</em>, 5(4):1164–1166, 2022</p>
+            <div class="pub-links">
+              <a class="btn" href="https://ijsred.com/volume5/issue4/IJSRED-V5I4P144.pdf" target="_blank" rel="noopener">pdf</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span data-year>2026</span> Bishal Panthi</span>
+      <span>Last updated December 2026</span>
+    </div>
+  </footer>
+
+</body>
+</html>

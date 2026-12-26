@@ -1,911 +1,199 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+  <title>Bishal Panthi</title>
+  <meta name="description" content="Bishal Panthi, undergraduate researcher in computer science at Vanderbilt University. Formal verification and robustness of neural networks, spiking neural networks, and trustworthy AI evaluation.">
+  <meta property="og:title" content="Bishal Panthi">
+  <meta property="og:description" content="Undergraduate researcher at Vanderbilt University working on formal guarantees for neural networks and trustworthy AI evaluation.">
+  <meta property="og:image" content="https://bishalpanthi321.github.io/assets/images/profile.png">
+  <link rel="icon" href="./assets/images/logo.ico">
 
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
 
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/main.css">
+  <script src="./assets/js/theme.js" defer></script>
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src=".\assets\images\Screenshot 2025-05-06 230130.png" alt="Bishal Panthi" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Bishal Panthi">Bishal Panthi</h1>
-
-          <p class="title">AI/ML Engineer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:bishal.panthi@vanderbilt.edu" class="contact-link">bishal.panthi@vanderbilt.edu</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+1 (615) 484-7251</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">Jan 13, 2002</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Nashville, Tennessee, USA</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/bishal-panthi-5b37bb218/" target="_blank" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/bishalpanthi321" target="_blank" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://x.com/BishalP63198777" target="_blank" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I am an enthusiast of explainable AI and medical imaging, with extensive experience in computational
-            modeling, multimodal ML, and AI platforms, driven by a passion to create transparent, impactful technology
-            at the intersection of healthcare, research, and global sustainability.
-          </p>
-
-          <p>
-            My expertise spans Python, R, MATLAB, and C++, with a strong foundation in machine learning frameworks like
-            TensorFlow and PyTorch. I have a proven track record of leading cross-functional teams to deliver innovative
-            solutions in healthcare and environmental sustainability.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What I'm Building</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img
-                  src="./assets\images\Ai-removebg-preview.png"
-                  alt="AI icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Explainable AI Systems</h4>
-                <p class="service-item-text">
-                  Designing interpretable and transparent AI models that bring trust to healthcare and real-world
-                  decision-making.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets\images\pngtree-artificial-intelligence-icon-ai-technology-symbol-in-gold-color-vector-png-image_14530068.png" alt="machine learning icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Machine Learning Research</h4>
-                <p class="service-item-text">
-                  Exploring novel architectures and cognitive-inspired algorithms for AI reasoning and memory
-                  simulation.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets\images\Flat Gold • App Store.jpg" alt="AI app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">AI-Driven Applications</h4>
-                <p class="service-item-text">
-                  Building intelligent apps that blend computer vision, NLP, and interactive explanations for medical
-                  imaging and beyond.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets\images\goldenbulb-removebg-preview.png" alt="innovation icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Innovation & Product Design</h4>
-                <p class="service-item-text">
-                  Merging deep tech with creativity—transforming bold AI concepts into products that solve real human
-                  problems.
-                </p>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">VANDERBILT UNIVERSITY</h4>
-
-              <span>2023 — 2027</span>
-
-              <p class="timeline-text">
-                James C. Seuss Scholarship, Dean’s List(each semester), Nichols Humanitarian Fund 2025, Commodore Cup
-                Finalist, Vanderbilt Blockchain
-
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title"> Hong Kong University of Science and Technology </h4>
-
-              <span> 2025 — 2026 </span>
-
-              <p class="timeline-text">
-                Exchange Student, Department of Computer Science and Engineering <br>
-                Courses: Deep Learning for Computer Vision, Machine Learning, Statistics for Machine Learning,
-                Artificial Intelligence
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Kathmandu Model College (KMC)
-              </h4>
-
-              <span>2019 — 2021</span>
-
-              <p class="timeline-text">
-                Merit Scholar(Only top 1%), National Astronomy Olympiad, Top 25 in National Math Olympiad
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Summer Intern, UBICOMP Lab</h4>
-
-              <span> May 2025 — Jul 2025</span>
-
-              <p class="timeline-text">
-                • Selected from 4,000+ applicants as one of 40 interns; ran user studies (12 participants) comparing
-                decision tree vs. logistic regression explanations. Found most relied on linear arithmetic shortcuts
-                while struggling to recall deeper trees (≥3 nodes).<br>
-                • Built a case-based retrieval system that reused prior examples for forward and counterfactual
-                reasoning,
-                raising behavior-prediction accuracy by 35%. <br>
-                • Designed a framework that stored simple heuristics (e.g., “higher feature 4 → Type 2”) instead of full
-                weights, reflecting how users compressed explanations. Showed DTs were faster but harder to memorize
-                than LRs.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Undergraduate Research Assistant, Vanderbilt University</h4>
-
-              <span>
-                Dec 2023 – Dec 2024
-              </span>
-
-              <p class="timeline-text">
-                • Automated multimodal data capture (video, gestures, speech) using OpenCV + librosa, reducing manual
-                annotation time by 40% and enabling faster iteration for behavioral analysis. <br>
-                • Designed and deployed SQL-backed dashboards (Python, R, PostgreSQL) that provided real-time student
-                engagement analytics, helping instructors tailor interventions dynamically. <br>
-                • Containerized data pipelines into Dockerized Flask microservices, ensuring reproducibility and
-                scalable deployment across different lab environments.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Summer Research Assistant, Vanderbilt University</h4>
-
-              <span>May 2024 - July 2024</span>
-
-              <p class="timeline-text">
-                • Trained and optimized TensorFlow/Keras neural networks to model cavitation bubble dynamics, achieving
-                98% accuracy on 20k+ experimental data points through advanced hyperparameter tuning and data
-                augmentation. <br>
-                • Integrated Runge–Kutta numerical solvers into ML workflows, reducing simulation runtime by 30% while
-                maintaining physical accuracy. <br>
-                • Developed a hybrid experimental + computational dataset calibration pipeline, which improved model
-                robustness and reproducibility across trials. <br>
-                • Validated predictions against experimental benchmarks, demonstrating alignment between theoretical
-                models and physical observations, and paving the way for more accurate fluid dynamics simulations.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Data Management & Visualization</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Statistical Analysis</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Literature Review</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Technical Software</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Research Publication</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Conferences</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>GitHub Project</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Research Publication</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Conferences</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>GitHub Project</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="Research Publication">
-              <a href="https://doi.org/10.22214/ijraset.2022.44310" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src=".\assets\images\download.jpg"
-                    alt="Conditions for Inscribed Triangle to Be Similar to Given Triangle" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Conditions for Inscribed Triangle to Be Similar to Given Triangle
-                </h3>
-
-                <p class="project-category">Research Publication</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Research Publication">
-              <a href="https://ijsred.com/volume5/issue4/IJSRED-V5I4P144.pdf" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets\images\IJSRED.jpg"
-                    alt="Probability Inequality Relation between the Area of Given Triangle and that of its Inscribed Triangle"
-                    loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Probability Inequality Relation between the Area of Given Triangle and that of
-                  its Inscribed Triangle </h3>
-
-                <p class="project-category">Research Publication</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Conferences">
-              <a href="https://anpaglobal.org/conferences-and-events/conference-2022/biomedical_2022/" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets\images\Slide54.JPG" alt="ANPA conference" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">ANPA conference</h3>
-
-                <p class="project-category">Conferences</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="Conferences">
-              <!-- <a href="#"> -->
-              <a></a>
-              <figure class="project-img">
-                <div class="project-item-icon-box">
-                  <ion-icon name="eye-outline"></ion-icon>
-                </div>
-
-                <img src="./assets\images\Screenshot 2025-09-17 101946.png"
-                  alt="International Conference International Conference on Qualitative and Quantitative Research Design(ICOQR)"
-                  loading="lazy">
-              </figure>
-
-              <h3 class="project-title">International Conference International Conference on Qualitative and
-                Quantitative Research Design(ICOQR) </h3>
-
-              <p class="project-category">Conferences</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="GitHub Project">
-              <a href="https://github.com/bishalpanthi321/MedicalIMAGEExplanation.git" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets\images\xai_img.png.png" alt="Medical Image Explanation" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Medical Image Explanation </h3>
-
-                <p class="project-category">GitHub Project</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="GitHub Project">
-              <a href="https://github.com/bishalpanthi321/vandy_hacks.git" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets\images\CiteMate AI.png" alt="CiteMate" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">CiteMate</h3>
-
-                <p class="project-category">GitHub Project</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="GitHub Project">
-              <a href="https://github.com/bishalpanthi321/Disease-Prediction.git" target="_blank">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets\images\plantdisease.png" alt="Plant Disease Detection" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Plant Disease Detection</h3>
-
-                <p class="project-category">GitHub Project</p>
-
-              </a>
-            </li>
-
-
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="https://ictframe.com/nepali-youth-wins-the-asia-pacific-innovation-challenge/" target="_blank">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets\images\APICImg.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Product Innovation</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Dec 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Asia Pacific Innovation Challenge</h3>
-
-                  <p class="blog-text">
-                    News Article: Winner under Sustainability in Business Theme
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://bowseat.org/programs/true-blue-fellowship/fellowship-news/" target="_blank">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets\images\Bowseat.png" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Community Service</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Feb 25, 2024</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Bow Seat Fellowship </h3>
-
-                  <p class="blog-text">
-                    Women Empowermen and Environmental Sustainability
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://opportunitydesk.org/2023/12/28/announcing-the-od-impact-challenge-2023-top-12-finalists/"
-                target="_blank">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets\images\ODIC-23-Logo.png" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">OD Impact Challenge</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Jan 04, 2024</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Opportunity Desk</h3>
-
-                  <p class="blog-text">
-                    Top 12 Finalists
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3221.8977273826795!2d-86.80523002438629!3d36.14470337244121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x886466a4a6ef8047%3A0xea511455173915d6!2sVanderbilt%20University!5e0!3m2!1sen!2shk!4v1758271937719!5m2!1sen!2shk"
-              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
+  <nav class="nav">
+    <div class="wrap">
+      <a class="nav-brand" href="./">Bishal Panthi</a>
+      <ul class="nav-links">
+        <li><a href="./" aria-current="page">about</a></li>
+        <li><a href="./publications.html">publications</a></li>
+        <li><a href="./cv.html">cv</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
     </div>
+  </nav>
+
+  <main class="wrap">
+
+    <!-- ================= ABOUT ================= -->
+    <div class="hero">
+      <div>
+        <h1>Bishal Panthi</h1>
+        <p class="tagline">B.S. Computer Science · Vanderbilt University</p>
+
+        <p>
+          Hi! I am a senior at <a href="https://www.vanderbilt.edu" target="_blank" rel="noopener">Vanderbilt University</a>
+          studying computer science. My research is about <strong>proving that AI systems behave the way we think they do</strong>:
+          formal guarantees for neural networks under perturbations and hardware noise, and evaluation methods whose
+          verdicts come with a proof.
+        </p>
+
+        <p>
+          I currently work with <a href="https://taylortjohnson.com" target="_blank" rel="noopener">Prof. Taylor T. Johnson</a>
+          in the <a href="https://www.verivital.com" target="_blank" rel="noopener">VeriVital Lab</a>, where I build
+          deterministic certificates showing that trained spiking neural networks keep firing the same spikes under input
+          perturbations and on-chip noise. Separately, I study the automated answer checkers used to train and score
+          language models, and built a Lean-based checker that backs every verdict with a machine-checked proof.
+        </p>
+
+        <p>
+          Previously, I was a UGRIP research intern at <a href="https://mbzuai.ac.ae" target="_blank" rel="noopener">MBZUAI</a>
+          with Dr. Velibor Bojković and Dr. Hilal AlQuabeh, studying the adversarial robustness of deep spiking networks,
+          and an IRIS research intern at the <a href="https://www.comp.nus.edu.sg" target="_blank" rel="noopener">National University of Singapore</a>
+          in the <a href="https://research.nus.edu.sg/ubicomplab/" target="_blank" rel="noopener">Ubicomp Lab</a> with Dr. Brian Y. Lim, modeling how people understand and remember AI explanations.
+        </p>
+
+        <p>
+          My interests span <strong>AI safety</strong>, <strong>formal verification</strong>, <strong>adversarial robustness</strong>,
+          and <strong>model and LLM evaluation</strong>.
+        </p>
+
+        <p class="callout">
+          I am applying to PhD programs for Fall 2027.
+        </p>
+      </div>
+
+      <figure class="portrait">
+        <img src="./assets/images/profile.png" alt="Portrait of Bishal Panthi" width="230" height="230">
+        <figcaption>
+          Nashville, TN<br>
+          bishal.panthi [at] vanderbilt.edu
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="links">
+      <a href="mailto:bishal.panthi@vanderbilt.edu">email</a>
+      <span aria-hidden="true">/</span>
+      <a href="./assets/pdf/Bishal_Panthi_CV.pdf" target="_blank" rel="noopener">cv</a>
+      <span aria-hidden="true">/</span>
+      <a href="https://github.com/bishalpanthi321" target="_blank" rel="noopener">github</a>
+      <span aria-hidden="true">/</span>
+      <a href="https://www.linkedin.com/in/bishal-panthi-5b37bb218/" target="_blank" rel="noopener">linkedin</a>
+      <span aria-hidden="true">/</span>
+      <a href="https://x.com/BishalP63198777" target="_blank" rel="noopener">x</a>
+    </div>
+
+    <!-- ================= NEWS ================= -->
+    <section>
+      <h2>News</h2>
+      <ul class="news">
+        <li>
+          <time>Fall 2026</time>
+          <span><em>Judges Should Show Their Work</em> was accepted to the <strong>AAAI-27 Bridge Program</strong>.</span>
+        </li>
+        <li>
+          <time>Fall 2026</time>
+          <span><em>Escape the Granny</em>, a two-player VR game for Meta Quest 3, won the Computer Science Immersion Showcase at Vanderbilt.</span>
+        </li>
+        <li>
+          <time>Sep 2026</time>
+          <span>Joined the Jean and Alexander Heard Libraries as a software development intern, building an LLM classification pipeline for dataweb.ai.</span>
+        </li>
+        <li>
+          <time>Summer 2026</time>
+          <span>Presented a poster on certifying internal noise in neuromorphic chips at the VUSE Summer Research Symposium.</span>
+        </li>
+        <li>
+          <time>Summer 2026</time>
+          <span>Presented work on adversarial robustness of deep SNNs at the UGRIP Research Symposium, MBZUAI (58 interns selected from 2,000+ applicants).</span>
+        </li>
+        <li>
+          <time>May 2026</time>
+          <span>Joined the VeriVital Lab with Prof. Taylor T. Johnson, supported by a VUSE Summer Research Fellowship.</span>
+        </li>
+        <li>
+          <time>Summer 2025</time>
+          <span>Research intern at the NUS <a href="https://research.nus.edu.sg/ubicomplab/" target="_blank" rel="noopener">Ubicomp Lab</a> through the IRIS program.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= SELECTED PUBLICATIONS ================= -->
+    <section>
+      <h2>Selected publications</h2>
+
+      <ol class="pubs">
+        <li class="pub">
+          <div class="venue">AAAI-27</div>
+          <div>
+            <p class="pub-title">Judges Should Show Their Work: Proof-Backed Verdicts for the Automated Checkers That Train and Score AI</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span> (sole author)</p>
+            <p class="pub-meta"><em>AAAI-27 Bridge Program</em>, 2027 <span class="status">Accepted</span></p>
+            <p class="pub-summary">
+              Nine widely used math answer checkers disagree by up to 27 points on identical outputs. A Lean-based checker
+              decides all 4,128 audited pairs with a machine-checked proof for every accept and reject.
+            </p>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="venue alt">Neurocomputing</div>
+          <div>
+            <p class="pub-title">A Deterministic Least Fixed-Point Certificate for Spike Preservation in Trained Spiking Neural Networks under Reset-by-Subtraction Dynamics</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span>, B. Wooding, T. T. Johnson</p>
+            <p class="pub-meta"><em>Neurocomputing</em>, 2026 <span class="status">Under review</span></p>
+            <p class="pub-summary">
+              A solver-free certificate that resolves the reset cascade as a least fixed point, certifying 85–93% of hidden-layer
+              spiking activity at ε = 0.1 on MNIST, Fashion-MNIST and CIFAR-10.
+            </p>
+            <div class="pub-links">
+              <a class="btn" href="https://github.com/bishalpanthi321/SNNProject" target="_blank" rel="noopener">code</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="pub">
+          <div class="venue muted">Poster</div>
+          <div>
+            <p class="pub-title">Certifying Internal Noise in Neuromorphic Chips</p>
+            <p class="pub-authors"><span class="me">B. Panthi</span>, B. Wooding, H. Zhang, T. T. Johnson</p>
+            <p class="pub-meta"><em>VUSE Summer Research Symposium</em>, Vanderbilt University, 2026</p>
+          </div>
+        </li>
+      </ol>
+
+      <p><a href="./publications.html">All publications &rarr;</a></p>
+    </section>
 
   </main>
 
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span data-year>2026</span> Bishal Panthi</span>
+      <span>Last updated December 2026</span>
+    </div>
+  </footer>
 
 </body>
-
 </html>
