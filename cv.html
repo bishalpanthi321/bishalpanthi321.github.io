@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV | Bishal Panthi</title>
   <meta name="description" content="Curriculum vitae of Bishal Panthi.">
-  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="./assets/images/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
+  <link rel="icon" href="./assets/images/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="./assets/images/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png?v=2">
 
   <script>
     (function () {
@@ -46,7 +46,6 @@
 
     <header class="page-head">
       <h1>Curriculum Vitae</h1>
-      <p>A web version of my CV. The PDF has the same content in print layout.</p>
       <div class="cv-actions">
         <a class="btn-primary" href="./assets/pdf/Bishal_Panthi_CV.pdf" target="_blank" rel="noopener">Download PDF</a>
       </div>
@@ -61,7 +60,7 @@
           <span class="when">Aug 2023 – May 2027 (expected)</span>
         </div>
         <p class="org">B.S. in Computer Science · GPA 3.90/4.00 · Nashville, TN</p>
-        <p class="with">Honors: James C. Seuss Scholar; Nichols Humanitarian Fund Fellow; Experience Vanderbilt Scholar; Dean's List</p>
+        <p class="with">Honors: James C. Seuss Scholar; Dean's List (every semester); Nichols Humanitarian Fund Fellow; VUSE Summer Research Program Fellow; Buchanan Library Fellow; Curb Center Creative Inquiry Grant</p>
       </div>
     </section>
 
@@ -69,64 +68,63 @@
     <section>
       <h2>Research experience</h2>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="role">Undergraduate Researcher, <a href="https://www.verivital.com" target="_blank" rel="noopener">VeriVital Lab</a></span>
-          <span class="when">May 2026 – Present</span>
-        </div>
-        <p class="org">Institute for Convergent Software Integrated Systems, Vanderbilt University · Nashville, TN</p>
-        <p class="with">Advisor: <a href="https://taylortjohnson.com" target="_blank" rel="noopener">Dr. Taylor T. Johnson</a></p>
-        <ul>
-          <li>Certifying internal noise in neuromorphic chips: proved which spikes are immune to bounded on-chip hardware noise without assuming a noise distribution; guaranteed the final prediction for 83–92% of inputs with no violations in 23,100 simulated noise draws.</li>
-          <li>Least fixed-point certificate for spike preservation (under review at <em>Neurocomputing</em>): certified 85–93% of hidden-layer spiking activity at perturbation size 0.1 across MNIST, Fashion-MNIST and CIFAR-10, with no violations in 27 settings.</li>
-          <li>Extended SNNV, the lab's spiking star-set verifier, from fully connected to convolutional architectures.</li>
-          <li>Proof-backed verdicts for automated answer checkers (accepted, AAAI-27 Bridge): exposed a 27-point accuracy spread among nine widely used math checkers and built a Lean-based checker that proves every verdict.</li>
-        </ul>
-      </div>
+      <ol class="tl">
+        <li class="tl-item current">
+          <div class="tl-when">May 2026 – Present</div>
+          <div class="tl-body">
+            <p class="tl-lab"><a href="https://www.verivital.com" target="_blank" rel="noopener">VeriVital Lab</a></p>
+            <p class="tl-org">Vanderbilt University · Nashville, TN</p>
+            <p class="tl-role">Undergraduate Researcher · Advisor: <a href="https://taylortjohnson.com" target="_blank" rel="noopener">Dr. Taylor T. Johnson</a></p>
+            <p class="tl-focus">Formal guarantees for spiking neural networks under input perturbations and on-chip hardware noise; proof-backed verdicts for the automated checkers that train and score AI.</p>
+            <ul class="tl-tags">
+              <li>Neurocomputing (under review)</li>
+              <li>AAAI-27 Bridge</li>
+              <li>VUSE Symposium poster</li>
+            </ul>
+          </div>
+        </li>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="role">UGRIP Research Intern</span>
-          <span class="when">May 2026 – Jul 2026</span>
-        </div>
-        <p class="org"><a href="https://mbzuai.ac.ae" target="_blank" rel="noopener">Mohamed bin Zayed University of Artificial Intelligence</a> · Abu Dhabi, UAE</p>
-        <p class="with">Mentors: <a href="https://www.linkedin.com/in/velibor-bojkovic-8242261b6/" target="_blank" rel="noopener">Dr. Velibor Bojković</a>, <a href="https://www.linkedin.com/in/halquabeh/" target="_blank" rel="noopener">Dr. Hilal AlQuabeh</a></p>
-        <ul>
-          <li>Studied the robustness of deep spiking networks (SEW-ResNet-18, CIFAR-10) to FGSM, PGD and Gaussian noise while varying neuron leak rate and time steps.</li>
-          <li>Found that a moderate leak rate (about 0.5 to 0.8) gives the most robust networks across time-step settings, and that leak and time steps do not simply trade off.</li>
-          <li>Fixed training failures (chance-level accuracy under SGD; neuron activity dying out without batch normalization) and released a documented experiment pipeline.</li>
-        </ul>
-      </div>
+        <li class="tl-item">
+          <div class="tl-when">May – Jul 2026</div>
+          <div class="tl-body">
+            <p class="tl-lab">UGRIP, <a href="https://mbzuai.ac.ae" target="_blank" rel="noopener">MBZUAI</a></p>
+            <p class="tl-org">Mohamed bin Zayed University of Artificial Intelligence · Abu Dhabi, UAE</p>
+            <p class="tl-role">Research Intern · Mentors: <a href="https://www.linkedin.com/in/velibor-bojkovic-8242261b6/" target="_blank" rel="noopener">Dr. Velibor Bojković</a>, <a href="https://www.linkedin.com/in/halquabeh/" target="_blank" rel="noopener">Dr. Hilal AlQuabeh</a></p>
+            <p class="tl-focus">Adversarial robustness of deep spiking neural networks: how neuron leak rate and time steps shape robustness to FGSM, PGD and Gaussian noise.</p>
+            <ul class="tl-tags">
+              <li>UGRIP Symposium talk</li>
+            </ul>
+          </div>
+        </li>
 
-      <div class="entry">
-        <div class="entry-head">
-          <span class="role">Research Intern, IRIS Program</span>
-          <span class="when">May 2025 – Jul 2025</span>
-        </div>
-        <p class="org"><a href="https://research.nus.edu.sg/ubicomplab/" target="_blank" rel="noopener">Ubicomp Lab</a>, School of Computing, National University of Singapore · Singapore</p>
-        <p class="with">Mentor: <a href="https://www.comp.nus.edu.sg/cs/people/brianlim/" target="_blank" rel="noopener">Dr. Brian Y. Lim</a></p>
-        <ul>
-          <li>Worked on CoXAM, a cognitive model that predicts how people understand AI explanations shown as rules (decision trees) or weights (linear models); helped design and analyze a user study that revealed seven distinct reasoning strategies.</li>
-          <li>Contributed a memory component for attributes, weights and rules, a timing component predicting response speed and accuracy, and an effort-versus-payoff strategy-selection step.</li>
-          <li>Helped analyze a larger study in which the model predicted human answers better than KNN, decision tree, linear regression and SHAP baselines (Rawshan, Wang and Lim, ACM IUI 2026).</li>
-        </ul>
-      </div>
+        <li class="tl-item">
+          <div class="tl-when">May – Jul 2025</div>
+          <div class="tl-body">
+            <p class="tl-lab"><a href="https://research.nus.edu.sg/ubicomplab/" target="_blank" rel="noopener">Ubicomp Lab</a>, NUS</p>
+            <p class="tl-org">School of Computing, National University of Singapore · Singapore</p>
+            <p class="tl-role">Research Intern, IRIS Program · Mentor: <a href="https://www.comp.nus.edu.sg/cs/people/brianlim/" target="_blank" rel="noopener">Dr. Brian Y. Lim</a></p>
+            <p class="tl-focus">Cognitive modeling of how people understand and remember AI explanations shown as decision trees or linear weights (CoXAM).</p>
+            <ul class="tl-tags">
+              <li>AI4X-AC 2026 poster</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <!-- ================= PUBLICATIONS ================= -->
     <section>
       <h2>Publications</h2>
-      <p>See the <a href="./publications.html">publications page</a> for papers, posters and presentations with summaries.</p>
+      <p>Listed on the <a href="./publications.html">publications page</a>.</p>
     </section>
 
     <!-- ================= HONORS ================= -->
     <section>
       <h2>Honors and awards</h2>
       <ul class="honors">
-        <li><span>UGRIP Research Internship, MBZUAI <span class="note">(58 selected from 2,000+ applicants)</span></span><span class="when">2026</span></li>
+        <li><span>UGRIP Research Internship, MBZUAI <span class="note">(acceptance rate &lt; 3%)</span></span><span class="when">2026</span></li>
         <li><span>VUSE Summer Research Program Fellowship, Vanderbilt School of Engineering <span class="note">($8,000)</span></span><span class="when">2026</span></li>
         <li><span>Buchanan Library Fellowship, Vanderbilt University</span><span class="when">2026</span></li>
-        <li><span>Winner, Computer Science Immersion Showcase, Vanderbilt University</span><span class="when">2026</span></li>
         <li><span>Third Place, Chancellor's Startup Competition, Vanderbilt University</span><span class="when">2025</span></li>
         <li><span>James C. Seuss Scholarship, Vanderbilt University</span><span class="when">2024</span></li>
         <li><span>Nepal National Team, International Olympiad on Astronomy and Astrophysics (IOAA)</span><span class="when">2021</span></li>
@@ -160,22 +158,6 @@
       </div>
     </section>
 
-    <!-- ================= PROJECTS ================= -->
-    <section>
-      <h2>Projects</h2>
-      <div class="entry">
-        <div class="entry-head">
-          <span class="role">Escape the Granny <span class="note" style="font-weight:400">(Unity, Meta Quest)</span></span>
-          <span class="when">Fall 2026</span>
-        </div>
-        <p class="org">Winner, Computer Science Immersion Showcase, Vanderbilt University · <a href="https://github.com/Vanderbilt-VR-2026/EscapeGranny" target="_blank" rel="noopener">code</a></p>
-        <ul>
-          <li>Two-player VR horror game for Meta Quest 3 in which one player hunts as the Granny and the other tries to escape as the Prisoner.</li>
-          <li>Implemented multiplayer with Photon Fusion 2 and built the multi-floor house environment, interactive objects, hiding spots and spatial audio.</li>
-        </ul>
-      </div>
-    </section>
-
     <!-- ================= TEACHING ================= -->
     <section>
       <h2>Teaching</h2>
@@ -188,6 +170,7 @@
           <li>Probability and Statistics for Engineering (MATH 2810)</li>
           <li>Probability and Mathematical Statistics (MATH 2820)</li>
           <li>Program Design and Data Structures (CS 2201)</li>
+          <li>Algorithms (CS 3250)</li>
         </ul>
       </div>
     </section>

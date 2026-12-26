@@ -466,3 +466,104 @@ footer .wrap {
   .nav, .theme-toggle, footer, .cv-actions { display: none; }
   body { font-size: 12pt; }
 }
+
+/* ---------- Research timeline (CV) ---------- */
+
+.tl {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  position: relative;
+}
+
+.tl-item {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 28px;
+  position: relative;
+  padding-bottom: 30px;
+}
+.tl-item:last-child { padding-bottom: 6px; }
+
+/* vertical rule */
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: 163px;
+  top: 12px;
+  bottom: -12px;
+  width: 2px;
+  background: var(--rule);
+}
+.tl-item:last-child::before { display: none; }
+
+/* dot */
+.tl-item::after {
+  content: "";
+  position: absolute;
+  left: 158px;
+  top: 7px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+  box-sizing: border-box;
+}
+.tl-item.current::after {
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.tl-when {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--faint);
+  text-align: right;
+  padding-top: 2px;
+  font-variant-numeric: tabular-nums;
+}
+.tl-item.current .tl-when { color: var(--accent); font-weight: 600; }
+
+.tl-body { padding-left: 14px; }
+.tl-body p { margin: 0; }
+
+.tl-lab {
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -.01em;
+  line-height: 1.35;
+}
+.tl-lab a { color: var(--text); }
+.tl-lab a:hover { color: var(--accent); }
+
+.tl-org { color: var(--muted); font-size: 16px; font-style: italic; }
+.tl-role { font-size: 16px; margin-top: 2px !important; }
+.tl-focus { margin-top: 8px !important; }
+
+.tl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+}
+.tl-tags li {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+
+@media (max-width: 760px) {
+  .tl-item { grid-template-columns: 1fr; gap: 2px; padding-left: 26px; }
+  .tl-item::before { left: 5px; }
+  .tl-item::after { left: 0; }
+  .tl-when { text-align: left; }
+  .tl-body { padding-left: 0; }
+}
