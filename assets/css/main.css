@@ -567,3 +567,12 @@ footer .wrap {
   .tl-when { text-align: left; }
   .tl-body { padding-left: 0; }
 }
+
+/* outlined badge for work in preparation */
+.venue.outline {
+  background: transparent;
+  color: var(--accent);
+  border: 1.5px solid var(--accent);
+  padding: 4px 6px;
+}
+[data-theme="dark"] .venue.outline { color: var(--accent); }
